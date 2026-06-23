@@ -8,6 +8,7 @@
     "start": "next start",
     "lint": "biome check",
     "lint:fix": "biome check --write",
+    "check:ai-elements": "node scripts/check-ai-elements-registry.mjs",
     "registry:build": "pnpm dlx shadcn@latest build"
   },
   "dependencies": {
